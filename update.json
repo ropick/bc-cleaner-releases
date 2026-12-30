@@ -1,8 +1,8 @@
 {
-  "versionCode": 0,
-  "versionName": "0.0.0",
-  "url": "https://github.com/ropick/bc-cleaner-releases/releases",
-  "apkUrl": "",
-  "sha256": "",
-  "notes": "Rilis pertama BC Cleaner disiapkan. Kunjungi https://ropick.github.io/"
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "url": "https://github.com/ropick/bc-cleaner-releases/releases/tag/v1.0.0",
+  "apkUrl": "https://github.com/ropick/bc-cleaner-releases/releases/download/v1.0.0/bccleaner.apk",
+  "notes": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\n## BC Cleaner 1.0.0 (Android 7.0+)\n\nRilis pertama **BC Cleaner** — bersihkan sampah penyebab HP lemot dengan tampilan lembut dan tenang.\n\n- **6 kategori sampah**: cache aplikasi, berkas sementara & gagal unduh lama, cache miniatur galeri, installer APK lama, folder kosong, dan sisa folder aplikasi terhapus.\n- **Aman & transparan**: rincian selalu ditampilkan sebelum dihapus, dengan tinjauan berkas satu per satu. Foto, video, musik, dan dokumen pribadi tidak pernah ikut terhapus.\n- **File Besar (≥20 MB)** di luar folder data aplikasi — tidak ada yang dipilih otomatis.\n- **Cache aplikasi lainnya (opsional)** lewat Akses Penggunaan, menuju tombol resmi *Hapus cache* Android.\n- **Dua cara akses**: Akses Semua File atau pilih folder lewat SAF.\n- **Update otomatis**: verifikasi `update.json` + checksum SHA-256, menimpa versi lama tanpa uninstall.\n- Tanpa iklan, tanpa pelacak, tanpa izin SMS/kontak/telepon. Pemindaian 100% di perangkat.\n\nRilis: https://github.com/ropick/bc-cleaner-releases/releases/latest",
+  "sha256": "a8c1c4afe2264366e8e35f0f58df9fb99ab767d20911611cca195b1f60d28320"
 }
